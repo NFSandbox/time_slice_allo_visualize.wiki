@@ -1,1 +1,0 @@
-Time Slice Scheduling Algorithm Visualizer
