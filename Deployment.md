@@ -1,3 +1,4 @@
+
 # Next.js Installation
 
 First, follow the [Next.js Offical Installation Guide](https://nextjs.org/docs/getting-started/installation) to install Next.js for this project.
@@ -35,3 +36,12 @@ npx http-server ./out -o -p 9999
 Running the script above at the root directory of the project 
 will set up an local server using `/out` directory, and the website will be available at:
 http://localhost:3000/simulate/
+
+# Github Pages
+
+This project has configured Github Actions for auto deployment to Github Pages.
+
+The Github Action script will automatically generate the static files and deploy it to the [Github Pages of this project](https://nfsandbox.github.io/time_slice_allo_visualize/).
+
+> - For script detail, check out [Auto-deployment Workflow Config of this project](https://github.com/NFSandbox/time_slice_allo_visualize/blob/main/.github/workflows/nextjs.yml)
+> - For more info about Github Pages, check out: https://pages.github.com/
