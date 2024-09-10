@@ -1,0 +1,37 @@
+# Next.js Installation
+
+First, follow the [Next.js Offical Installation Guide](https://nextjs.org/docs/getting-started/installation) to install Next.js for this project.
+
+# Static Export
+
+Since no Next.js Serverside Only feature is used, this project could be deployed using **Static Export** feature.
+
+To generate the production files, run:
+
+```shell
+next build
+```
+
+or
+
+```shell
+npm run build
+```
+
+Which would generate static files at `/out` directory.
+
+> For more info about Static Export, please check out [Next.js Offical Docs](https://nextjs.org/docs/app/building-your-application/deploying/static-exports)
+
+# Running Using Local Server
+
+If you successfully finished the first step, you should have Node.js env on your computer.
+
+To host a local server, you could use `http-server` as follow:
+
+```shell
+npx http-server ./out -o -p 9999
+```
+
+Running the script above at the root directory of the project 
+will set up an local server using `/out` directory, and the website will be available at:
+http://localhost:3000/simulate/
