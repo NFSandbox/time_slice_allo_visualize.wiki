@@ -62,7 +62,7 @@ And use callback to handle the change:
 
 _____
 
-The custom callback generator `handleIdxChangeGenerator` will take charge of validate the change of the `idx`:
+The custom callback generator `handleIdxChangeGenerator` will take charge of validating the change of the `idx`:
 
 - `idx` should greater than or equal to zero.
 - `idx` should not greater than maximum snapshot index `snapshots.length - 1`
