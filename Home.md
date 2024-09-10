@@ -4,7 +4,7 @@ You could use the side bar to find the article you want.
 
 # Presentation Download
 
-Check out [Presentation Wiki Page](./presentation) for all relevant info.
+Check out [Presentation Wiki Page](./Presentation-PDF-Download) for all relevant info.
 
 # Live Demo
 
