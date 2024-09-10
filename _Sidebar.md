@@ -2,6 +2,7 @@
 
 - [Simulator Design](./simulator-design)
 - [Visulizer Design](./visualizer-design)
+- [Deployment](./deployment)
 
 # Resources
 
