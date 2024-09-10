@@ -39,7 +39,9 @@ http://localhost:3000/simulate/
 
 # Github Pages
 
-This project has configured Github Actions for auto deployment to Github Pages. ![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/nfsandbox/time_slice_allo_visualize/nextjs.yml?style=for-the-badge&logo=next.js&label=Github%20Page%20Deployment)
+[![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/nfsandbox/time_slice_allo_visualize/nextjs.yml?style=for-the-badge&logo=next.js&label=Github%20Page%20Deployment)](https://github.com/NFSandbox/time_slice_allo_visualize/actions/workflows/nextjs.yml)
+
+This project has configured Github Actions for auto deployment to Github Pages.
 
 
 The Github Action script will automatically generate the static files and deploy it to the [Github Pages of this project](https://nfsandbox.github.io/time_slice_allo_visualize/).
