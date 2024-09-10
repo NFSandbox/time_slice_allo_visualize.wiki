@@ -1,3 +1,7 @@
+> [!important]
+> The website currently does not compatible with mobile devices due to screen size limit. Please using tablet, laptop or PC with normal screen size to access the website.
+
+
 # Basic Structure
 
 The basic layout of all visualization page are handled using `SimulatePageTemplate` in `/src/app/simulate/template.tsx`. This template is a React Component.
